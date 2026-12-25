@@ -1,59 +1,44 @@
-# 🏛️ Ayatollah Khamenei Speeches & Works Chronological Archive (1357–1404 / 1979–2026)
-### Official Textual Tree-Structured Corpus / آرشیو جامع و منظم درختی بیانات و آثار حضرت آیت‌الله خامنه‌ای
-
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
-[![Speeches: 1066](https://img.shields.io/badge/Full_Speeches-1%2C066-emerald.svg)](https://github.com/mostafao-alavi/khamenei-speeches-data)
-[![Time Span: 47 Years](https://img.shields.io/badge/Timeline-1357--1404-blue.svg)](https://github.com/mostafao-alavi/khamenei-speeches-data)
-[![Word Count: 3.15M](https://img.shields.io/badge/Total_Words-3.15M-purple.svg)](https://github.com/mostafao-alavi/khamenei-speeches-data)
-[![Encoding: UTF-8](https://img.shields.io/badge/Encoding-UTF--8-green.svg)](https://github.com/mostafao-alavi/khamenei-speeches-data)
+# 🇮🇷 آرشیو درختی و جامع بیانات حضرت آیت‌الله خامنه‌ای (۱۳۵۷ – ۱۴۰۴)
+### مخزن مرجع اسناد و متون کامل سخنرانی‌ها برای پژوهش‌های تاریخی، اسلامی و هوش مصنوعی
 
 ---
 
-## 🌐 Project Ecosystem / اکوسیستم مخازن سه‌گانه
-| Repository | Role | Content | Link |
-| :--- | :--- | :--- | :--- |
-| 📂 **`khamenei-speeches-data`** | **Primary Source Archive** | آرشیو درختی متن کامل سخنرانی‌ها به تفکیک سال و ماه (Markdown, JSON, HTML, PDF) | [GitHub](https://github.com/mostafao-alavi/khamenei-speeches-data) |
-| 📊 **`khamenei-speeches-datasets`** | **AI & Analytics Datasets** | دیتاست‌های تجمیعی هوش مصنوعی (Parquet, JSONL, SQLite FTS5) برای RAG و LLM | [GitHub](https://github.com/mostafao-alavi/khamenei-speeches-datasets) |
-| ⚙️ **`khamenei-speeches-tools`** | **Engineering & Crawler** | موتور دانلودر ضد مسدودی، ممیزی داده‌ها، و خط لوله استخراج و پاکسازی | [GitHub](https://github.com/mostafao-alavi/khamenei-speeches-tools) |
+## 📋 معرفی پروژه
+این مخزن میزبان آرشیو تاریخی، کامل و دسته‌بندی‌شده سخنرانی‌ها، خطبه‌ها و بیانات رسمی حضرت آیت‌الله سید علی خامنه‌ای در طول ۴۷ سال گذشته (از اردیبهشت ۱۳۵۷ تا دی ۱۴۰۴) است. هدف از ایجاد این مجموعه، ارائه یک پایگاه داده متنی معتبر، پاکسازی‌شده و منطبق بر استانداردهای جهانی داده‌ورزی جهت استفاده پژوهشگران، مورخان و توسعه‌دهندگان هوش مصنوعی است.
 
 ---
 
-## 🌍 Complete Multilingual Documentation / مستندات کامل چندزبانه
-برای مطالعه مستندات به زبان‌های دیگر، روی پیوندهای زیر کلیک کنید:
-- 🇮🇷 **[فارسی (Persian)](docs/README.fa.md)** - نسخه کامل فارسی
-- 🇬🇧 **[English (Default)](docs/README.en.md)** - Full English documentation
-- 🇸🇦 **[العربية (Arabic)](docs/README.ar.md)** - التوثيق الكامل باللغة العربية
-- 🇨🇳 **[中文 (Chinese)](docs/README.zh.md)** - 完整的中文技术文档
-- 🇫🇷 **[Français (French)](docs/README.fr.md)** - Documentation complète en français
-- 🇹🇷 **[Türkçe (Turkish)](docs/README.tr.md)** - Türkçe tam dokümantasyon
-- 🇷🇺 **[Русский (Russian)](docs/README.ru.md)** - Полная документация на русском языке
+## 🎯 خط‌مشی اصالت داده‌ها (Data Integrity Policy)
+در گردآوری این مجموعه، قانون سخت‌گیرانه **«صرفاً متن کامل سخنرانی»** اعمال شده است:
+1. **حذف گزیده‌ها و خلاصه‌ها:** هیچ‌گونه خلاصه خبر، تیترهای تقطیع‌شده یا بریده بیانات در این آرشیو ذخیره نشده است.
+2. **حذف تحلیل‌های ثانویه:** کلیه یادداشت‌ها، مقالات تحلیلی نویسندگان، و گزارش‌های رسانه‌ای پیرامون سخنرانی‌ها غربال و حذف شده‌اند تا صرفاً کلام اصلی و بدون تحریف حفظ شود.
+3. **انتخاب کامل‌ترین نسخه:** در صورتی که در یک تاریخ، چندین نگارش یا گزارش وجود داشته است، نگارشی که بیشترین تعداد کلمات و نسخه PDF رسمی اسکن‌شده را دارا بوده، به عنوان نسخه مرجع انتخاب گردیده است.
 
 ---
 
-## 🇬🇧 Project Highlights & Architecture Summary
-
-### Core Objective
-This repository serves as the definitive, open, and audit-grade chronological repository of all official speeches delivered by Seyyed Ali Khamenei between **1979 and 2026 (1357 to 1404 Solar Hijri)**. Every entry in this repository preserves **only unabridged, full-text transcripts**, rigorously filtering out news summaries, analytical commentaries, and partial excerpts.
-
-### Directory Organization
+## 📂 ساختار فایل‌ها و پوشه‌ها
+داده‌ها با یک ساختار درختی دقیق بر پایه سال و ماه سازماندهی شده‌اند:
 ```text
 data/
-├── 1357/
-│   └── 02/
-│       └── 13570222_id.../
-│           ├── content.md        # Complete sanitized Markdown text
-│           ├── metadata.json     # Standardized bibliographic metadata
-│           ├── original.html     # Raw HTML snapshot for verification
-│           └── document.pdf      # Official publication PDF (when available)
-...
-└── 1404/
-    └── 10/
-        └── 14041027_id58804_.../
+└── [سال]/
+    └── [ماه]/
+        └── [تاریخ]_[شناسه]_[عنوان]/
+            ├── content.md        # متن کامل بیانات با فرمت استاندارد Markdown
+            ├── metadata.json     # فراداده ساختاریافته (تاریخ شمسی و میلادی، موضوع، پیوند مرجع)
+            ├── original.html     # نسخه خام کد منبع وب جهت ارجاع و اصالت‌سنجی
+            └── document.pdf      # فایل سند رسمی PDF منتشرشده (در صورت وجود)
 ```
 
-### Key Metrics
-- **Total Unabridged Speeches:** 1,066
-- **Total Word Count:** 3,156,132 words
-- **Total Characters:** 16,533,837 characters
-- **Coverage:** 47 consecutive years (1357 SH through 1404 SH)
-- **Integrity Guarantee:** Deduplicated using word-count and transcript-audit scoring.
+---
+
+## 📊 مشخصات آماری آرشیو
+- **تعداد سخنرانی‌های کامل:** ۱,۰۶۶ سخنرانی
+- **تعداد کل کلمات:** ۳,۱۵۶,۱۳۲ کلمه
+- **تعداد کاراکترها:** ۱۶,۵۳۳,۸۳۷ نویسه
+- **بازه زمانی:** ۱۳۵۷/۰۲/۲۲ تا ۱۴۰۴/۱۰/۲۷ (۴۷ سال مداوم)
+
+---
+
+## 🔗 ریپازیتوری‌های مرتبط
+- [khamenei-speeches-datasets](https://github.com/mostafao-alavi/khamenei-speeches-datasets): خروجی‌های تجمیعی در فرمت‌های Parquet و JSONL و پایگاه داده جستجوی سریع SQLite FTS5.
+- [khamenei-speeches-tools](https://github.com/mostafao-alavi/khamenei-speeches-tools): ابزارهای پایتون برای خزش، بازرسی و ممیزی داده‌ها.
